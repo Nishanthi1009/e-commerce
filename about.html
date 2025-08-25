@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - LUXE Fashion</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="./src/styles.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Language Toggle -->
+    <div class="lang-toggle">
+        <button onclick="toggleLanguage()" class="btn btn-outline-gold btn-sm">
+            <i class="fas fa-language"></i>
+            <span id="langText">عربي</span>
+        </button>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-black" href="index.html">
+                <i class="fas fa-gem me-2 text-gold"></i>LUXE
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle text-black" href="#" data-bs-toggle="dropdown">Home</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="index.html">Homepage 1</a></li>
+                            <li><a class="dropdown-item" href="home2.html">Homepage 2</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle text-black" href="#" data-bs-toggle="dropdown">Women</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="women-clothing.html">Clothing</a></li>
+                            <li><a class="dropdown-item" href="women-accessories.html">Accessories</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle text-black" href="#" data-bs-toggle="dropdown">Men</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="men-clothing.html">Clothing</a></li>
+                            <li><a class="dropdown-item" href="men-accessories.html">Accessories</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-black active" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-black" href="services.html">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-black" href="blog.html">Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-black" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+                
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link text-black" href="login.html"><i class="fas fa-user"></i></a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-black position-relative" href="cart.html">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-gold">
+                                3
+                            </span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section position-relative" style="background-image: url('https://images.pexels.com/photos/1183266/pexels-photo-1183266.jpeg?auto=compress&cs=tinysrgb&w=1600'); height: 60vh;">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="row align-items-center justify-content-center text-center" style="height: 60vh;">
+                <div class="col-lg-8" data-aos="fade-up">
+                    <h1 class="display-2 fw-bold text-white mb-4">About LUXE Fashion</h1>
+                    <p class="lead text-white mb-0">
+                        Crafting luxury experiences through exceptional fashion since 2010
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Story -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <h2 class="display-4 fw-bold mb-4">Our Story</h2>
+                    <p class="lead mb-4">
+                        Founded in 2010, LUXE Fashion began as a small boutique with a big dream: 
+                        to make luxury fashion accessible to everyone who appreciates quality and style.
+                    </p>
+                    <p class="mb-4">
+                        Over the years, we've grown from a single store to a global fashion destination, 
+                        but our commitment to excellence remains unchanged. We carefully curate each piece 
+                        in our collection, working directly with designers and artisans who share our passion 
+                        for exceptional craftsmanship.
+                    </p>
+                    <p class="mb-4">
+                        Today, LUXE Fashion serves customers worldwide, offering an extensive selection 
+                        of premium clothing, accessories, and lifestyle products that embody sophistication 
+                        and contemporary elegance.
+                    </p>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left">
+                    <img src="https://images.pexels.com/photos/1040945/pexels-photo-1040945.jpeg?auto=compress&cs=tinysrgb&w=800" 
+                         alt="Our Story" class="img-fluid rounded shadow-lg">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Mission -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row text-center mb-5" data-aos="fade-up">
+                <div class="col-12">
+                    <h2 class="display-4 fw-bold mb-3">Our Mission</h2>
+                    <p class="lead text-muted">Empowering individuals through exceptional fashion</p>
+                </div>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="text-center p-4">
+                        <div class="feature-icon mb-3">
+                            <i class="fas fa-star fa-3x text-gold"></i>
+                        </div>
+                        <h4 class="fw-bold mb-3">Quality Excellence</h4>
+                        <p class="text-muted">
+                            We source only the finest materials and work with skilled artisans 
+                            to ensure every piece meets our exacting standards.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="text-center p-4">
+                        <div class="feature-icon mb-3">
+                            <i class="fas fa-heart fa-3x text-gold"></i>
+                        </div>
+                        <h4 class="fw-bold mb-3">Customer Passion</h4>
+                        <p class="text-muted">
+                            Your satisfaction is our priority. We're dedicated to providing 
+                            exceptional service and creating lasting relationships.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="text-center p-4">
+                        <div class="feature-icon mb-3">
+                            <i class="fas fa-leaf fa-3x text-gold"></i>
+                        </div>
+                        <h4 class="fw-bold mb-3">Sustainability</h4>
+                        <p class="text-muted">
+                            We're committed to responsible fashion, supporting ethical practices 
+                            and sustainable production methods.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Team -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row text-center mb-5" data-aos="fade-up">
+                <div class="col-12">
+                    <h2 class="display-4 fw-bold mb-3">Meet Our Team</h2>
+                    <p class="lead text-muted">The passionate people behind LUXE Fashion</p>
+                </div>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="team-card text-center">
+                        <div class="team-image mb-3">
+                            <img src="https://images.pexels.com/photos/1036622/pexels-photo-1036622.jpeg?auto=compress&cs=tinysrgb&w=400" 
+                                 alt="Sarah Johnson" class="img-fluid rounded-circle" style="width: 200px; height: 200px; object-fit: cover;">
+                        </div>
+                        <h5 class="fw-bold mb-2">Sarah Johnson</h5>
+                        <p class="text-gold mb-3">Founder & Creative Director</p>
+                        <p class="text-muted small">
+                            Sarah's vision and passion for fashion excellence drives our creative direction 
+                            and ensures every collection meets the highest standards.
+                        </p>
+                        <div class="social-links">
+                            <a href="#" class="text-gold me-2"><i class="fab fa-linkedin"></i></a>
+                            <a href="#" class="text-gold me-2"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="text-gold"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="team-card text-center">
+                        <div class="team-image mb-3">
+                            <img src="https://images.pexels.com/photos/1040945/pexels-photo-1040945.jpeg?auto=compress&cs=tinysrgb&w=400" 
+                                 alt="Michael Chen" class="img-fluid rounded-circle" style="width: 200px; height: 200px; object-fit: cover;">
+                        </div>
+                        <h5 class="fw-bold mb-2">Michael Chen</h5>
+                        <p class="text-gold mb-3">Head of Operations</p>
+                        <p class="text-muted small">
+                            Michael ensures our global supply chain runs smoothly and our customers 
+                            receive their orders quickly and efficiently.
+                        </p>
+                        <div class="social-links">
+                            <a href="#" class="text-gold me-2"><i class="fab fa-linkedin"></i></a>
+                            <a href="#" class="text-gold me-2"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="text-gold"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="team-card text-center">
+                        <div class="team-image mb-3">
+                            <img src="https://images.pexels.com/photos/1183266/pexels-photo-1183266.jpeg?auto=compress&cs=tinysrgb&w=400" 
+                                 alt="Emma Rodriguez" class="img-fluid rounded-circle" style="width: 200px; height: 200px; object-fit: cover;">
+                        </div>
+                        <h5 class="fw-bold mb-2">Emma Rodriguez</h5>
+                        <p class="text-gold mb-3">Customer Experience Manager</p>
+                        <p class="text-muted small">
+                            Emma leads our customer service team, ensuring every interaction with 
+                            LUXE Fashion exceeds expectations.
+                        </p>
+                        <div class="social-links">
+                            <a href="#" class="text-gold me-2"><i class="fab fa-linkedin"></i></a>
+                            <a href="#" class="text-gold me-2"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="text-gold"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row text-center mb-5" data-aos="fade-up">
+                <div class="col-12">
+                    <h2 class="display-4 fw-bold mb-3">What Our Customers Say</h2>
+                    <p class="lead text-muted">Real stories from our satisfied customers</p>
+                </div>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="testimonial-card bg-white p-4 rounded shadow-sm h-100">
+                        <div class="stars mb-3">
+                            <i class="fas fa-star text-gold"></i>
+                            <i class="fas fa-star text-gold"></i>
+                            <i class="fas fa-star text-gold"></i>
+                            <i class="fas fa-star text-gold"></i>
+                            <i class="fas fa-star text-gold"></i>
+                        </div>
+                        <p class="mb-4">
+                            "LUXE Fashion has completely transformed my wardrobe. The quality is exceptional 
+                            and the customer service is outstanding. I'm a customer for life!"
+                        </p>
+                        <div class="d-flex align-items-center">
+                            <img src="https://images.pexels.com/photos/1036622/pexels-photo-1036622.jpeg?auto=compress&cs=tinysrgb&w=100" 
+                                 alt="Customer" class="rounded-circle me-3" style="width: 50px; height: 50px; object-fit: cover;">
+                            <div>
+                                <h6 class="mb-0 fw-bold">Jessica Williams</h6>
+                                <small class="text-muted">Fashion Blogger</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="testimonial-card bg-white p-4 rounded shadow-sm h-100">
+                        <div class="stars mb-3">
+                            <i class="fas fa-star text-gold"></i>
+                            <i class="fas fa-star text-gold"></i>
+                            <i class="fas fa-star text-gold"></i>
+                            <i class="fas fa-star text-gold"></i>
+                            <i class="fas fa-star text-gold"></i>
+                        </div>
+                        <p class="mb-4">
+                            "The attention to detail and craftsmanship is incredible. Every piece I've 
+                            purchased has exceeded my expectations. Truly luxury fashion at its finest."
+                        </p>
+                        <div class="d-flex align-items-center">
+                            <img src="https://images.pexels.com/photos/1040945/pexels-photo-1040945.jpeg?auto=compress&cs=tinysrgb&w=100" 
+                                 alt="Customer" class="rounded-circle me-3" style="width: 50px; height: 50px; object-fit: cover;">
+                            <div>
+                                <h6 class="mb-0 fw-bold">David Thompson</h6>
+                                <small class="text-muted">Business Executive</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="testimonial-card bg-white p-4 rounded shadow-sm h-100">
+                        <div class="stars mb-3">
+                            <i class="fas fa-star text-gold"></i>
+                            <i class="fas fa-star text-gold"></i>
+                            <i class="fas fa-star text-gold"></i>
+                            <i class="fas fa-star text-gold"></i>
+                            <i class="fas fa-star text-gold"></i>
+                        </div>
+                        <p class="mb-4">
+                            "Fast shipping, beautiful packaging, and stunning clothes. LUXE Fashion 
+                            makes online shopping a pleasure. Highly recommend to anyone who values quality."
+                        </p>
+                        <div class="d-flex align-items-center">
+                            <img src="https://images.pexels.com/photos/1183266/pexels-photo-1183266.jpeg?auto=compress&cs=tinysrgb&w=100" 
+                                 alt="Customer" class="rounded-circle me-3" style="width: 50px; height: 50px; object-fit: cover;">
+                            <div>
+                                <h6 class="mb-0 fw-bold">Maria Garcia</h6>
+                                <small class="text-muted">Interior Designer</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="py-5 bg-black text-white">
+        <div class="container">
+            <div class="row align-items-center text-center" data-aos="fade-up">
+                <div class="col-12">
+                    <h3 class="display-5 fw-bold mb-4">Ready to Experience LUXE Fashion?</h3>
+                    <p class="lead mb-4">
+                        Join thousands of satisfied customers who trust us for their fashion needs.
+                    </p>
+                    <div class="d-flex justify-content-center gap-3">
+                        <a href="women-clothing.html" class="btn btn-gold btn-lg">Shop Women</a>
+                        <a href="men-clothing.html" class="btn btn-outline-light btn-lg">Shop Men</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <h5 class="text-gold mb-4">
+                        <i class="fas fa-gem me-2"></i>LUXE Fashion
+                    </h5>
+                    <p>Premium fashion destination for the modern individual. Discover luxury that defines your style.</p>
+                    <div class="social-links mt-3">
+                        <a href="#" class="text-gold me-3"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-gold me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-gold me-3"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-2">
+                    <h6 class="text-gold mb-4">Shop</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="women-clothing.html" class="text-light text-decoration-none">Women</a></li>
+                        <li><a href="men-clothing.html" class="text-light text-decoration-none">Men</a></li>
+                        <li><a href="women-accessories.html" class="text-light text-decoration-none">Accessories</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-2">
+                    <h6 class="text-gold mb-4">Company</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="about.html" class="text-light text-decoration-none">About Us</a></li>
+                        <li><a href="contact.html" class="text-light text-decoration-none">Contact</a></li>
+                        <li><a href="coming-soon.html" class="text-light text-decoration-none">Careers</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-4">
+                    <h6 class="text-gold mb-4">Contact Info</h6>
+                    <p><i class="fas fa-map-marker-alt me-2"></i>123 Fashion Street, NY 10001</p>
+                    <p><i class="fas fa-phone me-2"></i>+1 (555) 123-4567</p>
+                    <p><i class="fas fa-envelope me-2"></i>info@luxefashion.com</p>
+                </div>
+            </div>
+            
+            <hr class="my-4">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0">&copy; 2025 LUXE Fashion. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-end">
+                    <a href="#" class="text-light text-decoration-none me-3">Privacy Policy</a>
+                    <a href="#" class="text-light text-decoration-none">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="./src/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - LUXE Fashion</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="./src/styles.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Language Toggle -->
+    <div class="lang-toggle">
+        <button onclick="toggleLanguage()" class="btn btn-outline-gold btn-sm">
+            <i class="fas fa-language"></i>
+            <span id="langText">عربي</span>
+        </button>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-black" href="index.html">
+                <i class="fas fa-gem me-2 text-gold"></i>LUXE
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle text-black" href="#" data-bs-toggle="dropdown">Home</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="index.html">Homepage 1</a></li>
+                            <li><a class="dropdown-item" href="index2.html">Homepage 2</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle text-black" href="#" data-bs-toggle="dropdown">Women</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="product.html?category=women&type=clothing">Clothing</a></li>
+                            <li><a class="dropdown-item" href="product.html?category=women&type=accessories">Accessories</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle text-black" href="#" data-bs-toggle="dropdown">Men</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="product.html?category=men&type=clothing">Clothing</a></li>
+                            <li><a class="dropdown-item" href="product.html?category=men&type=accessories">Accessories</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-black" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-black active" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+                
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link text-black" href="login.html"><i class="fas fa-user"></i></a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-black position-relative" href="cart.html">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-gold">
+                                0
+                            </span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="contact-hero py-5 bg-light" style="margin-top: 76px;">
+        <div class="container">
+            <div class="row text-center" data-aos="fade-up">
+                <div class="col-12">
+                    <h1 class="display-4 fw-bold mb-3">Get In Touch</h1>
+                    <p class="lead text-muted">We'd love to hear from you. Send us a message and we'll respond as soon as possible.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-5">
+                <!-- Contact Form -->
+                <div class="col-lg-8">
+                    <div class="bg-white p-5 rounded-3 shadow-sm" data-aos="fade-right">
+                        <h3 class="fw-bold mb-4">Send us a Message</h3>
+                        
+                        <form id="contactForm">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label for="firstName" class="form-label">First Name *</label>
+                                    <input type="text" class="form-control" id="firstName" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="lastName" class="form-label">Last Name *</label>
+                                    <input type="text" class="form-control" id="lastName" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="email" class="form-label">Email Address *</label>
+                                    <input type="email" class="form-control" id="email" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="phone" class="form-label">Phone Number</label>
+                                    <input type="tel" class="form-control" id="phone">
+                                </div>
+                                <div class="col-12">
+                                    <label for="subject" class="form-label">Subject *</label>
+                                    <select class="form-select" id="subject" required>
+                                        <option value="">Choose a subject...</option>
+                                        <option value="general">General Inquiry</option>
+                                        <option value="order">Order Support</option>
+                                        <option value="product">Product Question</option>
+                                        <option value="shipping">Shipping & Returns</option>
+                                        <option value="technical">Technical Support</option>
+                                        <option value="partnership">Partnership</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                </div>
+                                <div class="col-12">
+                                    <label for="message" class="form-label">Message *</label>
+                                    <textarea class="form-control" id="message" rows="6" 
+                                              placeholder="Tell us how we can help you..." required></textarea>
+                                </div>
+                                <div class="col-12">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox" id="newsletter">
+                                        <label class="form-check-label" for="newsletter">
+                                            I'd like to receive updates about new products and special offers
+                                        </label>
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <button type="submit" class="btn btn-gold btn-lg px-5">
+                                        <i class="fas fa-paper-plane me-2"></i>Send Message
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="col-lg-4">
+                    <div class="contact-info" data-aos="fade-left">
+                        <!-- Contact Details -->
+                        <div class="bg-white p-4 rounded-3 shadow-sm mb-4">
+                            <h5 class="fw-bold mb-4">Contact Information</h5>
+                            
+                            <div class="contact-item d-flex align-items-start mb-4">
+                                <div class="contact-icon me-3">
+                                    <i class="fas fa-map-marker-alt fa-lg text-gold"></i>
+                                </div>
+                                <div>
+                                    <h6 class="fw-bold mb-1">Address</h6>
+                                    <p class="text-muted mb-0">
+                                        123 Fashion Street<br>
+                                        New York, NY 10001<br>
+                                        United States
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="contact-item d-flex align-items-start mb-4">
+                                <div class="contact-icon me-3">
+                                    <i class="fas fa-phone fa-lg text-gold"></i>
+                                </div>
+                                <div>
+                                    <h6 class="fw-bold mb-1">Phone</h6>
+                                    <p class="text-muted mb-0">
+                                        <a href="tel:+15551234567" class="text-decoration-none text-muted">
+                                            +1 (555) 123-4567
+                                        </a>
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="contact-item d-flex align-items-start mb-4">
+                                <div class="contact-icon me-3">
+                                    <i class="fas fa-envelope fa-lg text-gold"></i>
+                                </div>
+                                <div>
+                                    <h6 class="fw-bold mb-1">Email</h6>
+                                    <p class="text-muted mb-0">
+                                        <a href="mailto:info@luxefashion.com" class="text-decoration-none text-muted">
+                                            info@luxefashion.com
+                                        </a>
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="contact-item d-flex align-items-start">
+                                <div class="contact-icon me-3">
+                                    <i class="fas fa-clock fa-lg text-gold"></i>
+                                </div>
+                                <div>
+                                    <h6 class="fw-bold mb-1">Business Hours</h6>
+                                    <p class="text-muted mb-0">
+                                        Monday - Friday: 9:00 AM - 8:00 PM<br>
+                                        Saturday: 10:00 AM - 6:00 PM<br>
+                                        Sunday: 12:00 PM - 5:00 PM
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Social Media -->
+                        <div class="bg-white p-4 rounded-3 shadow-sm mb-4">
+                            <h5 class="fw-bold mb-4">Follow Us</h5>
+                            <div class="social-links d-flex gap-3">
+                                <a href="#" class="social-link bg-primary text-white rounded-circle d-flex align-items-center justify-content-center"
+                                   style="width: 45px; height: 45px;">
+                                    <i class="fab fa-facebook-f"></i>
+                                </a>
+                                <a href="#" class="social-link bg-info text-white rounded-circle d-flex align-items-center justify-content-center"
+                                   style="width: 45px; height: 45px;">
+                                    <i class="fab fa-twitter"></i>
+                                </a>
+                                <a href="#" class="social-link bg-danger text-white rounded-circle d-flex align-items-center justify-content-center"
+                                   style="width: 45px; height: 45px;">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                                <a href="#" class="social-link bg-warning text-white rounded-circle d-flex align-items-center justify-content-center"
+                                   style="width: 45px; height: 45px;">
+                                    <i class="fab fa-pinterest"></i>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Quick Support -->
+                        <div class="bg-light p-4 rounded-3">
+                            <h5 class="fw-bold mb-3">Need Quick Help?</h5>
+                            <p class="mb-3">Check out our frequently asked questions or browse our help center.</p>
+                            <div class="d-grid gap-2">
+                                <a href="#" class="btn btn-outline-dark btn-sm">
+                                    <i class="fas fa-question-circle me-2"></i>FAQ
+                                </a>
+                                <a href="#" class="btn btn-outline-dark btn-sm">
+                                    <i class="fas fa-life-ring me-2"></i>Help Center
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row mb-4" data-aos="fade-up">
+                <div class="col-12 text-center">
+                    <h3 class="fw-bold mb-3">Visit Our Store</h3>
+                    <p class="lead text-muted">Come see our latest collections in person</p>
+                </div>
+            </div>
+            
+            <div class="row">
+                <div class="col-12">
+                    <div class="map-container bg-white rounded-3 shadow-sm overflow-hidden" data-aos="fade-up" data-aos-delay="100">
+                        <!-- Map Placeholder -->
+                        <div class="map-placeholder bg-secondary d-flex align-items-center justify-content-center text-white" 
+                             style="height: 400px;">
+                            <div class="text-center">
+                                <i class="fas fa-map-marked-alt fa-4x mb-3"></i>
+                                <h5>Interactive Map</h5>
+                                <p>123 Fashion Street, New York, NY 10001</p>
+                                <button class="btn btn-gold">Get Directions</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <h5 class="text-gold mb-4">
+                        <i class="fas fa-gem me-2"></i>LUXE Fashion
+                    </h5>
+                    <p>Premium fashion destination for the modern individual. Discover luxury that defines your style.</p>
+                    <div class="social-links mt-3">
+                        <a href="#" class="text-gold me-3"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-gold me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-gold me-3"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-2">
+                    <h6 class="text-gold mb-4">Shop</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="product.html?category=women" class="text-light text-decoration-none">Women</a></li>
+                        <li><a href="product.html?category=men" class="text-light text-decoration-none">Men</a></li>
+                        <li><a href="product.html?type=accessories" class="text-light text-decoration-none">Accessories</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-2">
+                    <h6 class="text-gold mb-4">Company</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="about.html" class="text-light text-decoration-none">About Us</a></li>
+                        <li><a href="contact.html" class="text-light text-decoration-none">Contact</a></li>
+                        <li><a href="coming-soon.html" class="text-light text-decoration-none">Careers</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-4">
+                    <h6 class="text-gold mb-4">Contact Info</h6>
+                    <p><i class="fas fa-map-marker-alt me-2"></i>123 Fashion Street, NY 10001</p>
+                    <p><i class="fas fa-phone me-2"></i>+1 (555) 123-4567</p>
+                    <p><i class="fas fa-envelope me-2"></i>info@luxefashion.com</p>
+                </div>
+            </div>
+            
+            <hr class="my-4">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0">&copy; 2025 LUXE Fashion. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-end">
+                    <a href="#" class="text-light text-decoration-none me-3">Privacy Policy</a>
+                    <a href="#" class="text-light text-decoration-none">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Success Modal -->
+    <div class="modal fade" id="successModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-body text-center p-5">
+                    <i class="fas fa-check-circle fa-4x text-success mb-4"></i>
+                    <h3 class="fw-bold mb-3">Message Sent!</h3>
+                    <p class="mb-4">Thank you for contacting us. We'll get back to you within 24 hours.</p>
+                    <button type="button" class="btn btn-gold" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="./src/script.js"></script>
+    <script src="./src/contact.js"></script>
+</body>
+</html>

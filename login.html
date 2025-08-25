@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - LUXE Fashion</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="./src/styles.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+    <!-- Language Toggle -->
+    <div class="lang-toggle">
+        <button onclick="toggleLanguage()" class="btn btn-outline-gold btn-sm">
+            <i class="fas fa-language"></i>
+            <span id="langText">عربي</span>
+        </button>
+    </div>
+
+    <!-- Login Section -->
+    <section class="min-vh-100 d-flex align-items-center">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-5 col-md-7">
+                    <div class="auth-card bg-white rounded-3 shadow-lg p-5" data-aos="fade-up">
+                        <!-- Logo -->
+                        <div class="text-center mb-4">
+                            <a href="index.html" class="text-decoration-none">
+                                <h2 class="fw-bold text-black">
+                                    <i class="fas fa-gem me-2 text-gold"></i>LUXE
+                                </h2>
+                            </a>
+                        </div>
+
+                        <!-- Auth Toggle -->
+                        <ul class="nav nav-pills nav-justified mb-4" id="authTabs" role="tablist">
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link active" id="login-tab" data-bs-toggle="pill" data-bs-target="#login" type="button" role="tab">
+                                    Sign In
+                                </button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link" id="register-tab" data-bs-toggle="pill" data-bs-target="#register" type="button" role="tab">
+                                    Sign Up
+                                </button>
+                            </li>
+                        </ul>
+
+                        <div class="tab-content" id="authTabContent">
+                            <!-- Login Form -->
+                            <div class="tab-pane fade show active" id="login" role="tabpanel">
+                                <form id="loginForm">
+                                    <div class="mb-3">
+                                        <label for="loginEmail" class="form-label">Email Address</label>
+                                        <div class="input-group">
+                                            <span class="input-group-text">
+                                                <i class="fas fa-envelope text-muted"></i>
+                                            </span>
+                                            <input type="email" class="form-control" id="loginEmail" placeholder="Enter your email" required>
+                                        </div>
+                                    </div>
+
+                                    <div class="mb-3">
+                                        <label for="loginPassword" class="form-label">Password</label>
+                                        <div class="input-group">
+                                            <span class="input-group-text">
+                                                <i class="fas fa-lock text-muted"></i>
+                                            </span>
+                                            <input type="password" class="form-control" id="loginPassword" placeholder="Enter your password" required>
+                                            <button class="btn btn-outline-secondary" type="button" id="toggleLoginPassword">
+                                                <i class="fas fa-eye"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+
+                                    <div class="d-flex justify-content-between mb-4">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" id="rememberMe">
+                                            <label class="form-check-label" for="rememberMe">
+                                                Remember me
+                                            </label>
+                                        </div>
+                                        <a href="#" class="text-gold text-decoration-none" data-bs-toggle="modal" data-bs-target="#forgotPasswordModal">
+                                            Forgot password?
+                                        </a>
+                                    </div>
+
+                                    <div class="d-grid mb-4">
+                                        <button type="submit" class="btn btn-gold btn-lg">Sign In</button>
+                                    </div>
+                                </form>
+
+                                <!-- Social Login -->
+                                <div class="text-center mb-4">
+                                    <p class="text-muted mb-3">Or sign in with</p>
+                                    <div class="d-flex justify-content-center gap-3">
+                                        <button class="btn btn-outline-primary rounded-circle" style="width: 45px; height: 45px;">
+                                            <i class="fab fa-facebook-f"></i>
+                                        </button>
+                                        <button class="btn btn-outline-danger rounded-circle" style="width: 45px; height: 45px;">
+                                            <i class="fab fa-google"></i>
+                                        </button>
+                                        <button class="btn btn-outline-info rounded-circle" style="width: 45px; height: 45px;">
+                                            <i class="fab fa-twitter"></i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Register Form -->
+                            <div class="tab-pane fade" id="register" role="tabpanel">
+                                <form id="registerForm">
+                                    <div class="row g-3 mb-3">
+                                        <div class="col-6">
+                                            <label for="firstName" class="form-label">First Name</label>
+                                            <input type="text" class="form-control" id="firstName" placeholder="First name" required>
+                                        </div>
+                                        <div class="col-6">
+                                            <label for="lastName" class="form-label">Last Name</label>
+                                            <input type="text" class="form-control" id="lastName" placeholder="Last name" required>
+                                        </div>
+                                    </div>
+
+                                    <div class="mb-3">
+                                        <label for="registerEmail" class="form-label">Email Address</label>
+                                        <div class="input-group">
+                                            <span class="input-group-text">
+                                                <i class="fas fa-envelope text-muted"></i>
+                                            </span>
+                                            <input type="email" class="form-control" id="registerEmail" placeholder="Enter your email" required>
+                                        </div>
+                                    </div>
+
+                                    <div class="mb-3">
+                                        <label for="registerPassword" class="form-label">Password</label>
+                                        <div class="input-group">
+                                            <span class="input-group-text">
+                                                <i class="fas fa-lock text-muted"></i>
+                                            </span>
+                                            <input type="password" class="form-control" id="registerPassword" placeholder="Create password" required>
+                                            <button class="btn btn-outline-secondary" type="button" id="toggleRegisterPassword">
+                                                <i class="fas fa-eye"></i>
+                                            </button>
+                                        </div>
+                                        <div class="form-text">
+                                            Password must be at least 8 characters long
+                                        </div>
+                                    </div>
+
+                                    <div class="mb-3">
+                                        <label for="confirmPassword" class="form-label">Confirm Password</label>
+                                        <div class="input-group">
+                                            <span class="input-group-text">
+                                                <i class="fas fa-lock text-muted"></i>
+                                            </span>
+                                            <input type="password" class="form-control" id="confirmPassword" placeholder="Confirm password" required>
+                                        </div>
+                                    </div>
+
+                                    <div class="form-check mb-4">
+                                        <input class="form-check-input" type="checkbox" id="acceptTerms" required>
+                                        <label class="form-check-label" for="acceptTerms">
+                                            I agree to the <a href="#" class="text-gold">Terms of Service</a> and 
+                                            <a href="#" class="text-gold">Privacy Policy</a>
+                                        </label>
+                                    </div>
+
+                                    <div class="d-grid mb-4">
+                                        <button type="submit" class="btn btn-gold btn-lg">Create Account</button>
+                                    </div>
+                                </form>
+
+                                <!-- Newsletter Signup -->
+                                <div class="form-check text-center">
+                                    <input class="form-check-input" type="checkbox" id="newsletter" checked>
+                                    <label class="form-check-label text-muted" for="newsletter">
+                                        Subscribe to our newsletter for exclusive offers
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Back to Home -->
+                        <div class="text-center mt-4">
+                            <a href="index.html" class="text-muted text-decoration-none">
+                                <i class="fas fa-arrow-left me-2"></i>Back to Home
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Forgot Password Modal -->
+    <div class="modal fade" id="forgotPasswordModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Reset Password</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <p class="text-muted mb-4">Enter your email address and we'll send you a link to reset your password.</p>
+                    <form id="forgotPasswordForm">
+                        <div class="mb-3">
+                            <label for="resetEmail" class="form-label">Email Address</label>
+                            <input type="email" class="form-control" id="resetEmail" placeholder="Enter your email" required>
+                        </div>
+                        <div class="d-grid">
+                            <button type="submit" class="btn btn-gold">Send Reset Link</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Modal -->
+    <div class="modal fade" id="successModal" tabindex="-1" data-bs-backdrop="static" data-bs-keyboard="false">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-body text-center p-5">
+                    <i class="fas fa-check-circle fa-4x text-success mb-4"></i>
+                    <h3 class="fw-bold mb-3" id="successTitle">Welcome to LUXE Fashion!</h3>
+                    <p class="mb-4" id="successMessage">Your account has been created successfully.</p>
+                    <div class="d-grid gap-2">
+                        <a href="user-dashboard.html" class="btn btn-gold">Go to Dashboard</a>
+                        <a href="index.html" class="btn btn-outline-dark">Continue Shopping</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="./src/script.js"></script>
+    <script src="./src/auth.js"></script>
+</body>
+</html>

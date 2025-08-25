@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - LUXE Fashion</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="./src/styles.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Language Toggle -->
+    <div class="lang-toggle">
+        <button onclick="toggleLanguage()" class="btn btn-outline-gold btn-sm">
+            <i class="fas fa-language"></i>
+            <span id="langText">عربي</span>
+        </button>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-black" href="index.html">
+                <i class="fas fa-gem me-2 text-gold"></i>LUXE
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle text-black" href="#" data-bs-toggle="dropdown">Home</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="index.html">Homepage 1</a></li>
+                            <li><a class="dropdown-item" href="home2.html">Homepage 2</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle text-black" href="#" data-bs-toggle="dropdown">Women</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="women-clothing.html">Clothing</a></li>
+                            <li><a class="dropdown-item" href="women-accessories.html">Accessories</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle text-black" href="#" data-bs-toggle="dropdown">Men</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="men-clothing.html">Clothing</a></li>
+                            <li><a class="dropdown-item" href="men-accessories.html">Accessories</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-black" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-black active" href="services.html">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-black" href="blog.html">Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-black" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+                
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link text-black" href="login.html"><i class="fas fa-user"></i></a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-black position-relative" href="cart.html">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-gold">
+                                3
+                            </span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Breadcrumb -->
+    <section class="breadcrumb-section py-4 bg-light mt-5">
+        <div class="container">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                    <li class="breadcrumb-item active">Services</li>
+                </ol>
+            </nav>
+        </div>
+    </section>
+
+    <!-- Page Header -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row text-center" data-aos="fade-up">
+                <div class="col-12">
+                    <h1 class="display-4 fw-bold mb-3">Our Premium Services</h1>
+                    <p class="lead text-muted">Elevating your fashion experience with exceptional services</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Grid -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row g-4">
+                <!-- Personal Styling -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-card bg-white rounded-3 shadow-sm overflow-hidden h-100">
+                        <div class="service-image">
+                            <img src="https://images.pexels.com/photos/1036622/pexels-photo-1036622.jpeg?auto=compress&cs=tinysrgb&w=600" 
+                                 alt="Personal Styling" class="img-fluid" style="height: 250px; width: 100%; object-fit: cover;">
+                        </div>
+                        <div class="p-4">
+                            <div class="service-icon mb-3">
+                                <i class="fas fa-user-tie fa-2x text-gold"></i>
+                            </div>
+                            <h4 class="fw-bold mb-3">Personal Styling</h4>
+                            <p class="text-muted mb-4">
+                                Work one-on-one with our expert stylists to create a wardrobe that perfectly 
+                                reflects your personality and lifestyle.
+                            </p>
+                            <ul class="list-unstyled mb-4">
+                                <li class="mb-2"><i class="fas fa-check text-gold me-2"></i>Style consultation</li>
+                                <li class="mb-2"><i class="fas fa-check text-gold me-2"></i>Wardrobe audit</li>
+                                <li class="mb-2"><i class="fas fa-check text-gold me-2"></i>Personal shopping</li>
+                                <li class="mb-2"><i class="fas fa-check text-gold me-2"></i>Styling tips & tricks</li>
+                            </ul>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="h5 mb-0 text-gold fw-bold">From $199</span>
+                                <a href="service-details.html?service=styling" class="btn btn-gold">Learn More</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Custom Tailoring -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-card bg-white rounded-3 shadow-sm overflow-hidden h-100">
+                        <div class="service-image">
+                            <img src="https://images.pexels.com/photos/1040945/pexels-photo-1040945.jpeg?auto=compress&cs=tinysrgb&w=600" 
+                                 alt="Custom Tailoring" class="img-fluid" style="height: 250px; width: 100%; object-fit: cover;">
+                        </div>
+                        <div class="p-4">
+                            <div class="service-icon mb-3">
+                                <i class="fas fa-cut fa-2x text-gold"></i>
+                            </div>
+                            <h4 class="fw-bold mb-3">Custom Tailoring</h4>
+                            <p class="text-muted mb-4">
+                                Get the perfect fit with our expert tailoring services. From alterations 
+                                to bespoke creations, we ensure impeccable quality.
+                            </p>
+                            <ul class="list-unstyled mb-4">
+                                <li class="mb-2"><i class="fas fa-check text-gold me-2"></i>Professional alterations</li>
+                                <li class="mb-2"><i class="fas fa-check text-gold me-2"></i>Bespoke tailoring</li>
+                                <li class="mb-2"><i class="fas fa-check text-gold me-2"></i>Fit consultations</li>
+                                <li class="mb-2"><i class="fas fa-check text-gold me-2"></i>Express service available</li>
+                            </ul>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="h5 mb-0 text-gold fw-bold">From $89</span>
+                                <a href="service-details.html?service=tailoring" class="btn btn-gold">Learn More</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- VIP Shopping Experience -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-card bg-white rounded-3 shadow-sm overflow-hidden h-100">
+                        <div class="service-image">
+                            <img src="https://images.pexels.com/photos/1927259/pexels-photo-1927259.jpeg?auto=compress&cs=tinysrgb&w=600" 
+                                 alt="VIP Shopping" class="img-fluid" style="height: 250px; width: 100%; object-fit: cover;">
+                        </div>
+                        <div class="p-4">
+                            <div class="service-icon mb-3">
+                                <i class="fas fa-crown fa-2x text-gold"></i>
+                            </div>
+                            <h4 class="fw-bold mb-3">VIP Shopping Experience</h4>
+                            <p class="text-muted mb-4">
+                                Enjoy an exclusive shopping experience with private appointments, 
+                                champagne service, and personalized attention.
+                            </p>
+                            <ul class="list-unstyled mb-4">
+                                <li class="mb-2"><i class="fas fa-check text-gold me-2"></i>Private shopping session</li>
+                                <li class="mb-2"><i class="fas fa-check text-gold me-2"></i>Complimentary refreshments</li>
+                                <li class="mb-2"><i class="fas fa-check text-gold me-2"></i>Priority access to new arrivals</li>
+                                <li class="mb-2"><i class="fas fa-check text-gold me-2"></i>Exclusive member discounts</li>
+                            </ul>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="h5 mb-0 text-gold fw-bold">Complimentary</span>
+                                <a href="service-details.html?service=vip" class="btn btn-gold">Learn More</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Wardrobe Consultation -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="400">
+                    <div class="service-card bg-white rounded-3 shadow-sm overflow-hidden h-100">
+                        <div class="service-image">
+                            <img src="https://images.pexels.com/photos/1183266/pexels-photo-1183266.jpeg?auto=compress&cs=tinysrgb&w=600" 
+                                 alt="Wardrobe Consultation" class="img-fluid" style="height: 250px; width: 100%; object-fit: cover;">
+                        </div>
+                        <div class="p-4">
+                            <div class="service-icon mb-3">
+                                <i class="fas fa-tshirt fa-2x text-gold"></i>
+                            </div>
+                            <h4 class="fw-bold mb-3">Wardrobe Consultation</h4>
+                            <p class="text-muted mb-4">
+                                Transform your closet with our comprehensive wardrobe consultation service. 
+                                Maximize your style potential with what you already own.
+                            </p>
+                            <ul class="list-unstyled mb-4">
+                                <li class="mb-2"><i class="fas fa-check text-gold me-2"></i>Closet organization</li>
+                                <li class="mb-2"><i class="fas fa-check text-gold me-2"></i>Style assessment</li>
+                                <li class="mb-2"><i class="fas fa-check text-gold me-2"></i>Mix & match guidance</li>
+                                <li class="mb-2"><i class="fas fa-check text-gold me-2"></i>Shopping recommendations</li>
+                            </ul>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="h5 mb-0 text-gold fw-bold">From $149</span>
+                                <a href="service-details.html?service=wardrobe" class="btn btn-gold">Learn More</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Style Workshops -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="500">
+                    <div class="service-card bg-white rounded-3 shadow-sm overflow-hidden h-100">
+                        <div class="service-image">
+                            <img src="https://images.pexels.com/photos/1536619/pexels-photo-1536619.jpeg?auto=compress&cs=tinysrgb&w=600" 
+                                 alt="Style Workshops" class="img-fluid" style="height: 250px; width: 100%; object-fit: cover;">
+                        </div>
+                        <div class="p-4">
+                            <div class="service-icon mb-3">
+                                <i class="fas fa-chalkboard-teacher fa-2x text-gold"></i>
+                            </div>
+                            <h4 class="fw-bold mb-3">Style Workshops</h4>
+                            <p class="text-muted mb-4">
+                                Join our educational workshops to learn about color theory, body types, 
+                                fashion trends, and building a capsule wardrobe.
+                            </p>
+                            <ul class="list-unstyled mb-4">
+                                <li class="mb-2"><i class="fas fa-check text-gold me-2"></i>Color analysis workshop</li>
+                                <li class="mb-2"><i class="fas fa-check text-gold me-2"></i>Body type styling</li>
+                                <li class="mb-2"><i class="fas fa-check text-gold me-2"></i>Trend forecasting</li>
+                                <li class="mb-2"><i class="fas fa-check text-gold me-2"></i>Capsule wardrobe building</li>
+                            </ul>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="h5 mb-0 text-gold fw-bold">From $79</span>
+                                <a href="service-details.html?service=workshops" class="btn btn-gold">Learn More</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Virtual Styling -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="600">
+                    <div class="service-card bg-white rounded-3 shadow-sm overflow-hidden h-100">
+                        <div class="service-image">
+                            <img src="https://images.pexels.com/photos/1021693/pexels-photo-1021693.jpeg?auto=compress&cs=tinysrgb&w=600" 
+                                 alt="Virtual Styling" class="img-fluid" style="height: 250px; width: 100%; object-fit: cover;">
+                        </div>
+                        <div class="p-4">
+                            <div class="service-icon mb-3">
+                                <i class="fas fa-video fa-2x text-gold"></i>
+                            </div>
+                            <h4 class="fw-bold mb-3">Virtual Styling</h4>
+                            <p class="text-muted mb-4">
+                                Get professional styling advice from the comfort of your home with our 
+                                virtual styling sessions via video call.
+                            </p>
+                            <ul class="list-unstyled mb-4">
+                                <li class="mb-2"><i class="fas fa-check text-gold me-2"></i>Video consultation</li>
+                                <li class="mb-2"><i class="fas fa-check text-gold me-2"></i>Digital lookbooks</li>
+                                <li class="mb-2"><i class="fas fa-check text-gold me-2"></i>Online shopping assistance</li>
+                                <li class="mb-2"><i class="fas fa-check text-gold me-2"></i>Follow-up support</li>
+                            </ul>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="h5 mb-0 text-gold fw-bold">From $129</span>
+                                <a href="service-details.html?service=virtual" class="btn btn-gold">Learn More</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row text-center mb-5" data-aos="fade-up">
+                <div class="col-12">
+                    <h2 class="display-4 fw-bold mb-3">How Our Services Work</h2>
+                    <p class="lead text-muted">Simple steps to transform your style</p>
+                </div>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6 text-center" data-aos="fade-up" data-aos-delay="100">
+                    <div class="step-card p-4">
+                        <div class="step-number mb-3">
+                            <span class="bg-gold text-white rounded-circle d-inline-flex align-items-center justify-content-center" 
+                                  style="width: 60px; height: 60px; font-size: 1.5rem; font-weight: bold;">1</span>
+                        </div>
+                        <h5 class="fw-bold mb-3">Book Consultation</h5>
+                        <p class="text-muted">
+                            Schedule your initial consultation online or by phone. Choose the service 
+                            that best fits your needs.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6 text-center" data-aos="fade-up" data-aos-delay="200">
+                    <div class="step-card p-4">
+                        <div class="step-number mb-3">
+                            <span class="bg-gold text-white rounded-circle d-inline-flex align-items-center justify-content-center" 
+                                  style="width: 60px; height: 60px; font-size: 1.5rem; font-weight: bold;">2</span>
+                        </div>
+                        <h5 class="fw-bold mb-3">Meet Your Stylist</h5>
+                        <p class="text-muted">
+                            Work with our experienced stylists who understand your lifestyle, 
+                            preferences, and budget requirements.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6 text-center" data-aos="fade-up" data-aos-delay="300">
+                    <div class="step-card p-4">
+                        <div class="step-number mb-3">
+                            <span class="bg-gold text-white rounded-circle d-inline-flex align-items-center justify-content-center" 
+                                  style="width: 60px; height: 60px; font-size: 1.5rem; font-weight: bold;">3</span>
+                        </div>
+                        <h5 class="fw-bold mb-3">Get Personalized Plan</h5>
+                        <p class="text-muted">
+                            Receive a customized style plan, shopping list, and recommendations 
+                            tailored specifically to you.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6 text-center" data-aos="fade-up" data-aos-delay="400">
+                    <div class="step-card p-4">
+                        <div class="step-number mb-3">
+                            <span class="bg-gold text-white rounded-circle d-inline-flex align-items-center justify-content-center" 
+                                  style="width: 60px; height: 60px; font-size: 1.5rem; font-weight: bold;">4</span>
+                        </div>
+                        <h5 class="fw-bold mb-3">Transform Your Style</h5>
+                        <p class="text-muted">
+                            Implement your new style with ongoing support and follow-up sessions 
+                            to ensure your satisfaction.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Features -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row text-center mb-5" data-aos="fade-up">
+                <div class="col-12">
+                    <h2 class="display-4 fw-bold mb-3">Why Choose Our Services?</h2>
+                    <p class="lead text-muted">The benefits that set us apart</p>
+                </div>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6 text-center" data-aos="fade-up" data-aos-delay="100">
+                    <div class="feature-icon mb-3">
+                        <i class="fas fa-user-graduate fa-3x text-gold"></i>
+                    </div>
+                    <h5 class="fw-bold mb-3">Expert Stylists</h5>
+                    <p class="text-muted">
+                        Our certified fashion stylists have years of experience working with clients 
+                        from all backgrounds and style preferences.
+                    </p>
+                </div>
+                
+                <div class="col-lg-3 col-md-6 text-center" data-aos="fade-up" data-aos-delay="200">
+                    <div class="feature-icon mb-3">
+                        <i class="fas fa-heart fa-3x text-gold"></i>
+                    </div>
+                    <h5 class="fw-bold mb-3">Personalized Approach</h5>
+                    <p class="text-muted">
+                        Every service is tailored to your unique style, body type, lifestyle, 
+                        and personal preferences.
+                    </p>
+                </div>
+                
+                <div class="col-lg-3 col-md-6 text-center" data-aos="fade-up" data-aos-delay="300">
+                    <div class="feature-icon mb-3">
+                        <i class="fas fa-clock fa-3x text-gold"></i>
+                    </div>
+                    <h5 class="fw-bold mb-3">Flexible Scheduling</h5>
+                    <p class="text-muted">
+                        Book appointments that work with your schedule, including evenings 
+                        and weekends for your convenience.
+                    </p>
+                </div>
+                
+                <div class="col-lg-3 col-md-6 text-center" data-aos="fade-up" data-aos-delay="400">
+                    <div class="feature-icon mb-3">
+                        <i class="fas fa-shield-alt fa-3x text-gold"></i>
+                    </div>
+                    <h5 class="fw-bold mb-3">Satisfaction Guarantee</h5>
+                    <p class="text-muted">
+                        We stand behind our services with a 100% satisfaction guarantee. 
+                        If you're not happy, we'll make it right.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="py-5 bg-black text-white">
+        <div class="container">
+            <div class="row text-center" data-aos="fade-up">
+                <div class="col-12">
+                    <h3 class="display-5 fw-bold mb-4">Ready to Transform Your Style?</h3>
+                    <p class="lead mb-4">
+                        Book a consultation today and discover how our services can elevate your fashion game.
+                    </p>
+                    <div class="d-flex justify-content-center gap-3">
+                        <a href="contact.html" class="btn btn-gold btn-lg">Book Consultation</a>
+                        <a href="pricing.html" class="btn btn-outline-light btn-lg">View Pricing</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <h5 class="text-gold mb-4">
+                        <i class="fas fa-gem me-2"></i>LUXE Fashion
+                    </h5>
+                    <p>Premium fashion destination for the modern individual. Discover luxury that defines your style.</p>
+                    <div class="social-links mt-3">
+                        <a href="#" class="text-gold me-3"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-gold me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-gold me-3"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-2">
+                    <h6 class="text-gold mb-4">Shop</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="women-clothing.html" class="text-light text-decoration-none">Women</a></li>
+                        <li><a href="men-clothing.html" class="text-light text-decoration-none">Men</a></li>
+                        <li><a href="women-accessories.html" class="text-light text-decoration-none">Accessories</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-2">
+                    <h6 class="text-gold mb-4">Company</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="about.html" class="text-light text-decoration-none">About Us</a></li>
+                        <li><a href="contact.html" class="text-light text-decoration-none">Contact</a></li>
+                        <li><a href="coming-soon.html" class="text-light text-decoration-none">Careers</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-4">
+                    <h6 class="text-gold mb-4">Contact Info</h6>
+                    <p><i class="fas fa-map-marker-alt me-2"></i>123 Fashion Street, NY 10001</p>
+                    <p><i class="fas fa-phone me-2"></i>+1 (555) 123-4567</p>
+                    <p><i class="fas fa-envelope me-2"></i>info@luxefashion.com</p>
+                </div>
+            </div>
+            
+            <hr class="my-4">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0">&copy; 2025 LUXE Fashion. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-end">
+                    <a href="#" class="text-light text-decoration-none me-3">Privacy Policy</a>
+                    <a href="#" class="text-light text-decoration-none">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="./src/script.js"></script>
+</body>
+</html>
